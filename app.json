@@ -9,7 +9,8 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.recurrlyapp.recurrly"
     },
     "android": {
       "adaptiveIcon": {
@@ -39,18 +40,29 @@
           }
         }
       ],
-      ["expo-font",{
-        "fonts" : ["./assets/fonts/PlusJakartaSans-Regular.ttf",
-      "./assets/fonts/PlusJakartaSans-Blod.ttf",
-    "./assets/fonts/PlusJakartaSans-Medium.ttf",
-  "./assets/fonts/PlusJakartaSans-SemiBold.ttf",
-  "./assets/fonts/PlusJakartaSans-ExtraBold.ttf",
-  "./assets/fonts/PlusJakartaSans-Light.ttf"]
-      }]
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/PlusJakartaSans-Regular.ttf",
+            "./assets/fonts/PlusJakartaSans-Blod.ttf",
+            "./assets/fonts/PlusJakartaSans-Medium.ttf",
+            "./assets/fonts/PlusJakartaSans-SemiBold.ttf",
+            "./assets/fonts/PlusJakartaSans-ExtraBold.ttf",
+            "./assets/fonts/PlusJakartaSans-Light.ttf"
+          ]
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "748d7908-bb0d-49ed-ac21-aa2e8bce335c"
+      }
     }
   }
 }
